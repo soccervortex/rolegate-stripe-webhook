@@ -1,0 +1,17 @@
+{
+  "name": "rolegate-stripe-webhook",
+  "version": "1.0.0",
+  "description": "Stripe webhook receiver for the RoleGate Discord bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "stripe": "^23.3.0"
+  }
+}
